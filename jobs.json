@@ -1,0 +1,12 @@
+{
+ "contrib": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ]
+ },
+ "doctor": {
+  "kind": "doctor",
+  "last_end": "2026-12-18T22:05:41Z",
+  "last_status": "ok"
+ }
+}
